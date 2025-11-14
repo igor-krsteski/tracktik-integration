@@ -1,6 +1,6 @@
 # TrackTik Integration
 
-A **Laravel 12+** web application that integrates with **TrackTik** for employee management. It provides endpoints for importing employees from multiple providers, mapping their data, validating input, and syncing with TrackTik.  
+API application integrating with **TrackTik** for employee management. Provides endpoints to import employees from multiple providers, map their data, validate input, and sync records with TrackTik. 
 
 <br>
 
