@@ -32,7 +32,7 @@ class Provider2EmployeeValidator
                 'personal_info.email.required' => "Employee #$index: Email address is required.",
                 'personal_info.email.email' => "Employee #$index: Email address must be valid.",
                 'work_info.start_date.date' => "Employee #$index: Start date must be a valid date.",
-                'employment.status.in''work_info.current_status.in' => "Employee #$index: Status must be either 'employed', 'terminated', or 'on_leave'.",
+                'work_info.current_status.in' => "Employee #$index: Current status must be either 'employed', 'terminated', or 'on_leave'.",
             ]);
 
             if ($validator->fails()) {
