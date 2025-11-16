@@ -24,7 +24,7 @@ class Provider1EmployeeValidator
                 'last_name' => 'required|string',
                 'email_address' => 'required|email',
                 'hire_date' => 'nullable|date',
-                'status' => 'nullable|in:active,inactive',
+                'employment_status' => 'nullable|in:active,inactive,terminated',
             ], [
                 'emp_id.required' => "Employee #$index: Employee ID is required.",
                 'first_name.required' => "Employee #$index: First name is required.",
@@ -32,7 +32,7 @@ class Provider1EmployeeValidator
                 'email_address.required' => "Employee #$index: Email address is required.",
                 'email_address.email' => "Employee #$index: Email address must be valid.",
                 'hire_date.date' => "Employee #$index: Hire date must be a valid date.",
-                'status.in' => "Employee #$index: Status must be either 'active' or 'inactive'.",
+                'employment_status.in' => "Employee #$index: Employment status must be either 'active', 'inactive', or 'terminated'.",
             ]);
 
             if ($validator->fails()) {
